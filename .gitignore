@@ -1,0 +1,9 @@
+data/
+models/
+PROGRESS.md
+*.pt
+*.npy
+*.hdf5
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
